@@ -2,6 +2,12 @@
 
 A secure, stylish, offline-capable chat application with end-to-end encryption, friend codes, and real-time messaging.
 
+## 🚀 One-Click Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/siddugarlapati/offline_chatting)
+
+Click the button above to deploy automatically!
+
 ## Features
 
 - **Authentication**: Email or phone number login with encrypted local storage
